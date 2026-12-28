@@ -35,3 +35,17 @@ Total Lite findings: 3
 ## License
 
 MIT License.
+
+---
+
+## Free Web Calculators, Guides & Full Offline Suite (30 Tools)
+
+| Tier | What You Get | Link |
+|---|---|---|
+| **Free Lite (MIT)** | Core zero-dependency offline Python CLI in this repo | Included here |
+| **Pro Edition** | Full offline automation, HTML/CSV/JSON executive reports & edge-case checks | [Docker Compose & K8s OOM + Cloud Cost Auditor ($24 Early Bird)](https://jess-dev-tools.myshoppex.io/product/docker-compose-k8s-resource-oom-cloud-cost-offline-auditor-cli-v1-0-early-bird-24-value-34) |
+| **All-Access Mega Bundle v2.2 ($129, Save 68%)** | All **30 offline Python CLIs, n8n packs & vaults** (15 unified modules, one-time download) | [Get All 30 Tools ($129)](https://jess-dev-tools.myshoppex.io/product/all-access-complete-mega-bundle-v2-0-every-offline-tool-n8n-workflow-129-value-397-save-68) |
+
+- **Free Interactive Calculator (Zero Backend)**: [4 Free Browser-Only Dev & Finance Calculators](https://jessjcccc-cloud.github.io/tools/)
+- **In-Depth Offline Guide**: [12 Free Offline Engineering & Finance Guides](https://jessjcccc-cloud.github.io/guides/)
+- **Full 30-Tool Catalog & 4 Free Calculators**: [Jess Dev Tools](https://jessjcccc-cloud.github.io/)
